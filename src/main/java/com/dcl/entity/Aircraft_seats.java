@@ -53,7 +53,7 @@ public class Aircraft_seats {
 	@JoinColumn(name="aircraft_Id")
 	private Aircraft aircraft;
 	
-	@OneToMany(mappedBy="aircraftSeat",fetch=FetchType.LAZY)
+	@OneToMany(mappedBy="aircraftSeat")
 	private List<Booking_Seats> bookingSeats;
 	
 }
