@@ -41,7 +41,7 @@ public class Booking {
 	private String bReference;
 	
 	@Enumerated(EnumType.STRING)
-	@Column(nullable = false)
+//	@Column(nullable = false)
 	private BookingStatus bookingStatus=BookingStatus.PENDING;
 	
 	@CreationTimestamp

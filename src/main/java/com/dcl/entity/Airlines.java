@@ -26,6 +26,7 @@ public class Airlines {
 	
 	private Integer airline_Id;
 
+	@Column(nullable=false)
 	private String airline_name;
 	
 	@Column(unique=true,nullable=false)

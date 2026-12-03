@@ -32,8 +32,10 @@ public class Passengers {
 	private Integer passenger_Id;
 	@Column(nullable = false)
 	private String passengerName;
+	
 	@Column(nullable = false)
 	private Integer age;
+	
 	@Column(nullable = false)
 	private String gender;
 	

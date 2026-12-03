@@ -45,7 +45,7 @@ public class Flights {
 	@Enumerated(EnumType.STRING)
 	private FlightStatus status=FlightStatus.SCHEDULED;
 	
-	
+	@Column(nullable=false)
 	private Double price;
 	
 	@OneToMany(mappedBy="flight")

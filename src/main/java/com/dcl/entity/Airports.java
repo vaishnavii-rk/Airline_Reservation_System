@@ -30,7 +30,7 @@ public class Airports {
 	@Column(nullable=false)
 	private String airport_name;
 	
-	@Column(unique=true)
+	@Column(unique=true , nullable=false)
 	private String airport_code;
 	
 	@Column(nullable = false)

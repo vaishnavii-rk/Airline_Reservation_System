@@ -42,6 +42,7 @@ public class User {
 	@Column(nullable=false)
 	private String password;
 	
+	@Column(unique=true,length=10)
 	private String phone;
 	
 	@Enumerated(EnumType.STRING)

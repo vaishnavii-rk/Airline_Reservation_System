@@ -40,12 +40,12 @@ import lombok.Setter;
 public class Aircraft_seats {
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
-	
 	private Integer seat_Id;
 	
-	
+	@Column(nullable=false)
 	private String seat_number;
 	
+	@Column(nullable=false)
 	@Enumerated(EnumType.STRING)
 	private SeatClass seatClass;
 	
